@@ -1,0 +1,26 @@
+1:"$Sreact.fragment"
+2:I[485,["619","static/chunks/619-ba102abea3e3d0e4.js","485","static/chunks/485-3d1d1ed21f0ee752.js","177","static/chunks/app/layout-52284f44de5e5714.js"],"SiteStoreProvider"]
+3:I[4327,["619","static/chunks/619-ba102abea3e3d0e4.js","485","static/chunks/485-3d1d1ed21f0ee752.js","177","static/chunks/app/layout-52284f44de5e5714.js"],"default"]
+4:I[6532,["619","static/chunks/619-ba102abea3e3d0e4.js","485","static/chunks/485-3d1d1ed21f0ee752.js","177","static/chunks/app/layout-52284f44de5e5714.js"],"Banner"]
+5:"$Sreact.suspense"
+6:I[6532,["619","static/chunks/619-ba102abea3e3d0e4.js","485","static/chunks/485-3d1d1ed21f0ee752.js","177","static/chunks/app/layout-52284f44de5e5714.js"],"HeaderFallback"]
+7:I[6532,["619","static/chunks/619-ba102abea3e3d0e4.js","485","static/chunks/485-3d1d1ed21f0ee752.js","177","static/chunks/app/layout-52284f44de5e5714.js"],"Header"]
+8:I[9766,[],""]
+9:I[9567,["485","static/chunks/485-3d1d1ed21f0ee752.js","39","static/chunks/app/error-5e74e5bcf0dcfe6f.js"],"default"]
+a:I[8924,[],""]
+b:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","345","static/chunks/app/not-found-f083fd472968e438.js"],""]
+c:I[1959,[],"ClientPageRoot"]
+d:I[7265,["619","static/chunks/619-ba102abea3e3d0e4.js","485","static/chunks/485-3d1d1ed21f0ee752.js","814","static/chunks/app/portfolios/page-b9bbb5c282898cf2.js"],"default"]
+10:I[4431,[],"OutletBoundary"]
+12:I[5278,[],"AsyncMetadataOutlet"]
+14:I[4431,[],"ViewportBoundary"]
+16:I[4431,[],"MetadataBoundary"]
+18:I[8731,["485","static/chunks/485-3d1d1ed21f0ee752.js","219","static/chunks/app/global-error-5a034cacbd765615.js"],"default"]
+:HL["/anywhere-studio-concept/_next/static/css/40806fb720baccd0.css","style"]
+0:{"P":null,"b":"E8lFWPKgXjsHuszL-8sQp","p":"/anywhere-studio-concept","c":["","portfolios",""],"i":false,"f":[[["",{"children":["portfolios",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/anywhere-studio-concept/_next/static/css/40806fb720baccd0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":""}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap","rel":"stylesheet"}]]}],["$","body",null,{"children":["$","$L2",null,{"children":["$","div",null,{"className":"page","children":[["$","$L3",null,{}],["$","$L4",null,{}],["$","$5",null,{"fallback":["$","$L6",null,{}],"children":["$","$L7",null,{}]}],["$","$L8",null,{"parallelRouterKey":"children","error":"$9","errorStyles":[],"errorScripts":[],"template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"overview","children":[["$","header",null,{"className":"ovhead","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"There is nothing at this address."}]]}],["$","p",null,{"children":["$","$Lb",null,{"href":"/","className":"textlink","children":"Go to the Studio"}]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}]]}],{"children":["portfolios",["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$Lc",null,{"Component":"$d","searchParams":{},"params":{},"promises":["$@e","$@f"]}],null,["$","$L10",null,{"children":["$L11",["$","$L12",null,{"promise":"$@13"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$L14",null,{"children":"$L15"}],null],["$","$L16",null,{"children":["$","div",null,{"hidden":true,"children":["$","$5",null,{"fallback":null,"children":"$L17"}]}]}]]}],false]],"m":"$undefined","G":["$18",[["$","link","0",{"rel":"stylesheet","href":"/anywhere-studio-concept/_next/static/css/40806fb720baccd0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"s":false,"S":true}
+e:{}
+f:"$0:f:0:1:2:children:2:children:1:props:children:0:props:params"
+15:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+11:null
+13:{"metadata":[["$","title","0",{"children":"Studio · Anywhere concept"}],["$","meta","1",{"name":"description","content":"Unofficial concept of the Anywhere Studio screen for fuel terminal analysts."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]],"error":null,"digest":"$undefined"}
+17:"$13:metadata"
